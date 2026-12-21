@@ -244,3 +244,19 @@ export {
   type CursorKey,
   type HolderLease,
 } from "./pagination.js";
+
+export {
+  createResilientRegistryClient,
+  isTransientError,
+  RpcTimeoutError,
+  AmbiguousSubmissionError,
+  DEFAULT_TIMEOUT_MS,
+  DEFAULT_MAX_RETRIES,
+  DEFAULT_BASE_BACKOFF_MS,
+  DEFAULT_MAX_BACKOFF_MS,
+  type ResilientRegistryClient,
+  type ResilientRegistryClientOptions,
+  type ResilientCallOptions,
+  type RetryEvent,
+  type FailoverEvent,
+} from "./client.js";
