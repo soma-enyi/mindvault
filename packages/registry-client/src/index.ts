@@ -227,3 +227,20 @@ export async function listResources(
   const tx = await (client as any).list({ start, limit });
   return tx.result as Resource[];
 }
+
+export {
+  DEFAULT_PAGE_SIZE,
+  DEFAULT_MAX_PAGES,
+  PaginationGuardError,
+  iteratePages,
+  iterateResources,
+  iterateListedResources,
+  iterateCreatorResources,
+  iterateTagResources,
+  iterateHolderLeases,
+  type PaginationGuardReason,
+  type PaginationOptions,
+  type PageStep,
+  type CursorKey,
+  type HolderLease,
+} from "./pagination.js";
